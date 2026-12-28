@@ -1,0 +1,8 @@
+{
+  "schema": "roi224_margin10_v1",
+  "manifest_sha256": "9289711a30e2b6a07ebac02d9600140ab62571a85f974e884bcabc8834570ead",
+  "side": 224,
+  "margin": 0.1,
+  "images": 2578,
+  "feature_count": 59
+}

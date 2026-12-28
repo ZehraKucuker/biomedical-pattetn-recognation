@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="169.47368mm" viewBox="0 0 456 483" xml:lang="tr" role="img" aria-labelledby="figure_title figure_desc" stroke-linejoin="round">
+<title id="figure_title">Meme ultrasonu görüntülerinin sınıflandırılmasında öznitelik seçimi ve değerlendirme</title>
+<desc id="figure_desc">BUS-BRA eğitim verisinde klasik, ResNet-18 ve DeiT-Tiny özniteliklerinin üç seçim koşulunda doğrusal SVM ile değerlendirilmesi. İç değerlendirmede beş kat kullanılır. Dış testler BrEaST ve BUSI üzerinde gerçekleştirilir.</desc>
+<rect x="0" y="0" width="456" height="483" fill="#FFFFFF" stroke="none" stroke-width="0.75"/>
+<g id="input">
+<rect x="4" y="4" width="166" height="53" fill="#EEF4F8" stroke="#193E5B" stroke-width="0.95"/>
+<text x="87" y="23.6675" font-family="Calibri, Carlito, Arial, sans-serif" font-size="14.5" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">BUS-BRA</text>
+<text x="87" y="37.4020" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10.8" font-weight="700" font-style="normal" fill="#132D44" text-anchor="middle">1.064 hasta · 1.875 görüntü</text>
+<text x="87" y="49.5500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#304A5E" text-anchor="middle">İyi ve kötü huylu lezyonlar</text>
+<path d="M170 30.5 L190 30.5" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M188.6 27.4 L188.6 33.6 L194 30.5 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="194" y="4" width="258" height="53" fill="#FFFFFF" stroke="#193E5B" stroke-width="0.95"/>
+<rect x="204" y="12" width="48" height="37" fill="#F0F6F7" stroke="#00685F" stroke-width="0.85"/>
+<path d="M208 15.1 L248 15.1 L248 45.9 L208 45.9 Z" fill="none" stroke="#00685F" stroke-width="0.7" stroke-dasharray="2.2 1.6"/>
+<path d="M208 32.5 C208 25.5 215.8 23.3 218.9 18.5 C222.7 13.2 229.4 15.3 232.8 17.2 C238.4 20.9 246.2 18.4 247.8 26.8 C249 31.1 244 33 242.8 38.1 C240.4 46.9 233 45.8 226.5 45.4 C222 44.8 218.7 42.8 217.1 40.8 C213 37.5 208 38.1 208 32.5 Z" fill="#A8D6CD" stroke="#00685F" stroke-width="1.1"/>
+<text x="352.5" y="21.1060" font-family="Calibri, Carlito, Arial, sans-serif" font-size="12.4" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">İlgi bölgesinin (ROI) belirlenmesi</text>
+<text x="352.5" y="34.4000" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Uzman maskesi · Her kenarda %10 pay</text>
+<text x="352.5" y="47.3500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Gri tonlu görüntü · 224 × 224 piksel</text>
+</g>
+<g id="feature_extraction">
+<path d="M323 57 L323 66" fill="none" stroke="#3C586C" stroke-width="1.1"/>
+<path d="M74.5 66 L381.5 66" fill="none" stroke="#3C586C" stroke-width="1.1"/>
+<path d="M74.5 66 L74.5 73" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M71.35 71.6 L77.65 71.6 L74.5 77 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<path d="M228 66 L228 73" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M224.85 71.6 L231.15 71.6 L228 77 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<path d="M381.5 66 L381.5 73" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M378.35 71.6 L384.65 71.6 L381.5 77 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="4.0" y="77" width="141" height="66" fill="#FFFFFF" stroke="#193E5B" stroke-width="0.92"/>
+<rect x="4.0" y="77" width="141" height="20" fill="#193E5B" stroke="none" stroke-width="0.75"/>
+<text x="74.5" y="90.5485" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.9" font-weight="700" font-style="normal" fill="#FFFFFF" text-anchor="middle">Klasik öznitelikler</text>
+<text x="74.5" y="110.8540" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.6" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">59 öznitelik</text>
+<text x="74.5" y="124.3397" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.65" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Yoğunluk, GLCM, LBP,</text>
+<text x="74.5" y="136.4398" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.65" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">DCT ve Haar-DWT</text>
+<path d="M74.5 143 L74.5 152" fill="none" stroke="#3C586C" stroke-width="1.05"/>
+<rect x="157.5" y="77" width="141" height="66" fill="#FFFFFF" stroke="#193E5B" stroke-width="0.92"/>
+<rect x="157.5" y="77" width="141" height="20" fill="#193E5B" stroke="none" stroke-width="0.75"/>
+<text x="228" y="90.5485" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.9" font-weight="700" font-style="normal" fill="#FFFFFF" text-anchor="middle">ResNet-18</text>
+<text x="228" y="110.8540" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.6" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">512 öznitelik</text>
+<text x="228" y="124.3397" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.65" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Küresel ortalama havuzlama</text>
+<text x="228" y="136.4398" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.65" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Sabit ImageNet ağırlıkları</text>
+<path d="M228 143 L228 152" fill="none" stroke="#3C586C" stroke-width="1.05"/>
+<rect x="311.0" y="77" width="141" height="66" fill="#FFFFFF" stroke="#193E5B" stroke-width="0.92"/>
+<rect x="311.0" y="77" width="141" height="20" fill="#193E5B" stroke="none" stroke-width="0.75"/>
+<text x="381.5" y="90.5485" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.9" font-weight="700" font-style="normal" fill="#FFFFFF" text-anchor="middle">DeiT-Tiny</text>
+<text x="381.5" y="110.8540" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.6" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">192 öznitelik</text>
+<text x="381.5" y="124.3397" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.65" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Sınıf belirteci</text>
+<text x="381.5" y="136.4398" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.65" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Sabit ImageNet ağırlıkları</text>
+<path d="M381.5 143 L381.5 152" fill="none" stroke="#3C586C" stroke-width="1.05"/>
+<path d="M74.5 152 L381.5 152" fill="none" stroke="#3C586C" stroke-width="1.05"/>
+<path d="M228 152 L228 158" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M224.85 156.6 L231.15 156.6 L228 162 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+</g>
+<g id="feature_selection">
+<text x="228" y="187.1500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#304A5E" text-anchor="middle">Seçim için her hastanın öznitelik vektörlerinin ortalaması alınır.</text>
+<text x="228" y="173.6540" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.6" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">Her öznitelik grubu için üç ayrı seçim koşulu</text>
+<path d="M228 192 L228 199" fill="none" stroke="#3C586C" stroke-width="1.06"/>
+<path d="M74.5 199 L381.5 199" fill="none" stroke="#3C586C" stroke-width="1.06"/>
+<path d="M74.5 199 L74.5 206" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M71.35 204.6 L77.65 204.6 L74.5 210 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="4.0" y="210" width="141" height="50" fill="#EEF4F8" stroke="#193E5B" stroke-width="0.9"/>
+<text x="74.5" y="224.7225" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.5" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">Tüm öznitelikler</text>
+<text x="74.5" y="238.9500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Seçim uygulanmadan</text>
+<text x="74.5" y="251.1500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">59, 512 veya 192 öznitelik</text>
+<path d="M74.5 260 L74.5 269" fill="none" stroke="#3C586C" stroke-width="1.06"/>
+<path d="M228 199 L228 206" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M224.85 204.6 L231.15 204.6 L228 210 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="157.5" y="210" width="141" height="50" fill="#EEF4F8" stroke="#193E5B" stroke-width="0.9"/>
+<text x="228" y="224.7225" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.5" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">mRMR-FCQ</text>
+<text x="228" y="238.9500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Tek seferde seçilen</text>
+<text x="228" y="251.1500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">ilk 20 öznitelik</text>
+<path d="M228 260 L228 269" fill="none" stroke="#3C586C" stroke-width="1.06"/>
+<path d="M381.5 199 L381.5 206" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M378.35 204.6 L384.65 204.6 L381.5 210 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="311.0" y="210" width="141" height="50" fill="#EEF4F8" stroke="#193E5B" stroke-width="0.9"/>
+<text x="381.5" y="224.7225" font-family="Calibri, Carlito, Arial, sans-serif" font-size="11.5" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">Bootstrap mRMR-FCQ</text>
+<text x="381.5" y="238.9500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">50 tekrarda en sık seçilen</text>
+<text x="381.5" y="251.1500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">20 öznitelik</text>
+<path d="M381.5 260 L381.5 269" fill="none" stroke="#3C586C" stroke-width="1.06"/>
+<path d="M74.5 269 L381.5 269" fill="none" stroke="#3C586C" stroke-width="1.06"/>
+</g>
+<g id="classifier">
+<path d="M228 269 L228 276" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M224.85 274.6 L231.15 274.6 L228 280 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="34" y="280" width="388" height="53" fill="#E7F4F1" stroke="#00685F" stroke-width="1"/>
+<text x="228" y="296.4375" font-family="Calibri, Carlito, Arial, sans-serif" font-size="12.5" font-weight="700" font-style="normal" fill="#00685F" text-anchor="middle">Doğrusal SVM ile sınıflandırma · 3 × 3 = 9 deney koşulu</text>
+<text x="228" y="311.1500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Seçim ve ölçekleme yalnızca BUS-BRA’nın eğitim bölümünde yapılır.</text>
+<text x="228" y="324.4500" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">C ve karar eşiği üç katlı iç çapraz doğrulama ile belirlenir.</text>
+</g>
+<g id="evaluation">
+<path d="M228 333 L228 343" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M111.5 343 L344.5 343" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M111.5 343 L111.5 350" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M108.35 348.6 L114.65 348.6 L111.5 354 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<path d="M344.5 343 L344.5 350" fill="none" stroke="#3C586C" stroke-width="1.12"/>
+<path d="M341.35 348.6 L347.65 348.6 L344.5 354 Z" fill="#3C586C" stroke="none" stroke-width="0"/>
+<rect x="4" y="354" width="215" height="125" fill="#FFFFFF" stroke="none" stroke-width="0.75"/>
+<rect x="4" y="354" width="215" height="23" fill="#EEF4F8" stroke="none" stroke-width="0.75"/>
+<rect x="4" y="354" width="215" height="125" fill="none" stroke="#193E5B" stroke-width="0.9"/>
+<text x="111.5" y="368.9430" font-family="Calibri, Carlito, Arial, sans-serif" font-size="12.2" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">İç değerlendirme</text>
+<path d="M4 377 L219 377" fill="none" stroke="#193E5B" stroke-width="0.7"/>
+<rect x="237" y="354" width="215" height="125" fill="#FFFFFF" stroke="none" stroke-width="0.75"/>
+<rect x="237" y="354" width="215" height="23" fill="#E7F4F1" stroke="none" stroke-width="0.75"/>
+<rect x="237" y="354" width="215" height="125" fill="none" stroke="#00685F" stroke-width="0.9"/>
+<text x="344.5" y="368.9430" font-family="Calibri, Carlito, Arial, sans-serif" font-size="12.2" font-weight="700" font-style="normal" fill="#00685F" text-anchor="middle">Dış test</text>
+<path d="M237 377 L452 377" fill="none" stroke="#00685F" stroke-width="0.7"/>
+<text x="111.5" y="393.3705" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10.7" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">BUS-BRA · Hasta bazında 5 dış kat</text>
+<text x="111.5" y="407.1028" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.85" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Hasta başına ortalama karar skoru</text>
+<text x="111.5" y="420.1028" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.85" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">ROC-AUC (ortalama ± standart sapma)</text>
+<path d="M16 428 L207 428" fill="none" stroke="#A5B7C1" stroke-width="0.7"/>
+<text x="111.5" y="444.3548" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10.65" font-weight="700" font-style="normal" fill="#193E5B" text-anchor="middle">Katlar arası seçim kararlılığı</text>
+<text x="111.5" y="457.6028" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.85" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Jaccard benzerliği ve Nogueira ölçütü</text>
+<text x="111.5" y="470.5555" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.7" font-weight="400" font-style="normal" fill="#304A5E" text-anchor="middle">Her iki yöntem için ayrı hesaplanır.</text>
+<text x="344.5" y="393.3705" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10.7" font-weight="700" font-style="normal" fill="#00685F" text-anchor="middle">Eğitimde BUS-BRA’nın tamamı kullanılır.</text>
+<text x="344.5" y="407.0555" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.7" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">Modeller ve karar eşikleri sabit tutulur.</text>
+<text x="344.5" y="422.9075" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10.5" font-weight="700" font-style="normal" fill="#132D44" text-anchor="middle">BrEaST · 252 vaka (birincil)</text>
+<text x="344.5" y="436.8075" font-family="Calibri, Carlito, Arial, sans-serif" font-size="10.5" font-weight="700" font-style="normal" fill="#132D44" text-anchor="middle">BUSI · 451 görüntü (destekleyici)</text>
+<path d="M249 443 L440 443" fill="none" stroke="#A5B7C1" stroke-width="0.7"/>
+<text x="344.5" y="457.5870" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.8" font-weight="400" font-style="normal" fill="#132D44" text-anchor="middle">ROC-AUC ve ΔAUC (%95 güven aralığı)</text>
+<text x="344.5" y="470.5555" font-family="Calibri, Carlito, Arial, sans-serif" font-size="9.7" font-weight="400" font-style="normal" fill="#304A5E" text-anchor="middle">2.000 eşleştirilmiş bootstrap tekrarı</text>
+</g>
+</svg>

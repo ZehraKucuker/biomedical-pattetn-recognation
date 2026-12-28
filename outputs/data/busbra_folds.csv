@@ -1,0 +1,11 @@
+fold,diagnosis,images,patients
+1.0,benign,254,144
+1.0,malignant,122,68
+2.0,benign,260,144
+2.0,malignant,125,69
+3.0,benign,246,145
+3.0,malignant,120,68
+4.0,benign,246,145
+4.0,malignant,119,69
+5.0,benign,262,144
+5.0,malignant,121,68

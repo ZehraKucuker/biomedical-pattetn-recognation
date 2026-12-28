@@ -1,0 +1,17 @@
+{
+  "k": 20,
+  "bootstrap_repeats": 50,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "seed": 20261209,
+  "references_included": true,
+  "shared_svm": true,
+  "selector": "mRMR-FCQ",
+  "fcq_correlation_floor": 1e-06,
+  "exploratory_after_initial_external_test": true,
+  "manifest_sha256": "9289711a30e2b6a07ebac02d9600140ab62571a85f974e884bcabc8834570ead",
+  "elapsed_seconds": 72.86573459999636
+}
