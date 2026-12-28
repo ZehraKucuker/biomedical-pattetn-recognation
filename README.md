@@ -1,4 +1,4 @@
-# Meme Ultrasonu Görüntülerinin Sınıflandırılmasında Klasik ve Derin Özniteliklerin Seçimi: Kararlılık ve Dış Veri Genellemesi
+# Meme Ultrasonu Sınıflandırmasında Öznitelik Seçim Kararlılığı ve Dış Test Performansı
 
 ## Projenin amacı
 
